@@ -1,0 +1,18 @@
+# 常见视频格式
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.m4v
+*.mpeg
+*.mpg
+*.3gp
+
+# 兼容大写后缀（防止在 Linux 等区分大小写的系统上漏掉）
+*.MP4
+*.MOV
+*.AVI
+*.MKV
